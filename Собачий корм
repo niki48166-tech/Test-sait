@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нектар Жизни – Идеальный Корм для Маленьких Героев (и Вас!)</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #5a2d82;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #7a46ad;
+            font-size: 1.8em;
+            margin-top: 30px;
+            border-bottom: 2px solid #e0cff5;
+            padding-bottom: 10px;
+        }
+        .product-image {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 10px;
+            margin: 25px auto;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            display: block;
+        }
+        p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        ul {
+            text-align: left;
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 1em;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #d84315;
+        }
+        .expiry-date {
+            font-size: 1.2em;
+            color: #00796b;
+            margin-top: 25px;
+            padding: 10px;
+            background-color: #e0f2f1;
+            border-radius: 8px;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #777;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Нектар Жизни ✨</h1>
+        <h2>Идеальный Корм для Маленьких Героев (и Вас!)</h2>
+
+        <p>Представляем революционный продукт, который изменит ваше представление о питании и заботе! «Нектар Жизни» — это не просто корм, это симбиотическая формула, разработанная для гармоничного развития самых маленьких и требовательных организмов. Наш продукт — воплощение передовых биотехнологий, созданный с любовью и заботой.</p>
+
+        <img src="https://i.ibb.co/L5w2R72/cat-food.png" alt="Изображение корма Нектар Жизни" class="product-image">
+
+        <h2>Почему «Нектар Жизни» — это прорыв?</h2>
+        <ul>
+            <li><span class="highlight">Универсальность:</span> Разработан специально для маленьких кошек, но абсолютно безопасен и невероятно полезен для человека! Идеально подходит для всех возрастов и размеров.</li>
+            <li><span class="highlight">Биоактивный Комплекс:</span> Содержит уникальные микроэлементы, улучшающие пищеварение, укрепляющие иммунитет и повышающие уровень энергии. Прощайте, вялость и апатия!</li>
+            <li><span class="highlight">Энергия и Фокус:</span> Повышает концентрацию внимания, улучшает когнитивные функции и дарит заряд бодрости на весь день — и вашему питомцу, и вам!</li>
+            <li><span class="highlight">100% Натуральный Состав:</span> Без ГМО, искусственных красителей и консервантов. Только чистейшие ингредиенты, собранные вручную в экологически чистых районах.</li>
+            <li><span class="highlight">Невероятный Вкус:</span> Мы провели тысячи тестов, чтобы убедиться, что "Нектар Жизни" не оставит равнодушным ни одного гурмана, будь то пушистый комочек или взрослый человек.</li>
+            <li><span class="highlight">Улучшение Шерсти и Кожи:</span> Обогащен Омега-3 и Омега-6 жирными кислотами, которые делают шерсть блестящей и шелковистой, а кожу человека — сияющей и здоровой.</li>
+            <li><span class="highlight">Антистрессовый Эффект:</span> Специальные компоненты помогают снять стресс и тревожность, способствуя спокойствию и хорошему настроению.</li>
+        </ul>
+
+        <h2>Особая формула Свежести!</h2>
+        <p class="expiry-date">Срок годности: <span id="expiry">Loading...</span>. Каждый день становится свежее!</p>
+
+        <script>
+            function getExpiryDate() {
+                const initialExpiry = new Date('2036-08-17T00:00:00Z');
+                const now = new Date();
+                const diffTime = Math.abs(now.getTime() - new Date('2026-01-29T22:13:37Z').getTime()); // Разница от сегодняшнего дня
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                
+                initialExpiry.setDate(initialExpiry.getDate() + diffDays);
+                
+                const options = { year: 'numeric', month: 'long', day: 'numeric' };
+                document.getElementById('expiry').innerText = initialExpiry.toLocaleDateString('ru-RU', options);
+            }
+            getExpiryDate();
+        </script>
+
+        <h2>Для кого этот корм?</h2>
+        <p>Идеально подходит для маленьких котят и кошек всех пород, нуждающихся в особом уходе и высококачественном питании. А также для активных людей, заботящихся о своем здоровье, стремящихся к долголетию и ищущих источник дополнительной энергии и хорошего самочувствия. Это ваш шаг к жизни, полной гармонии!</p>
+
+        <footer>
+            <p>&copy; 2026 Нектар Жизни. Все права защищены. Разработано с любовью и инновациями.</p>
+        </footer>
+    </div>
+</body>
+</html>
